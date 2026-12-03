@@ -11,7 +11,7 @@ class Kfuse < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/sambaram/kfuse/releases/download/v0.1.1/kfuse_0.1.1_darwin_amd64.tar.gz"
-      sha256 "2598bc5c95af79fb0a6176b5e9e6dbf29e59eda1faf8f128c311593ef769a9ac"
+      sha256 "9f27203574e80b9d06f11754751dadd8ba2778e4afd2a6bf4b4aceb27d0f6039"
 
       define_method(:install) do
         bin.install "kfuse"
@@ -19,7 +19,7 @@ class Kfuse < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/sambaram/kfuse/releases/download/v0.1.1/kfuse_0.1.1_darwin_arm64.tar.gz"
-      sha256 "26bb2bef011087525da8f008c2e5508d1a7ebdfef25f91d29098358e7f12a349"
+      sha256 "eda8a247f8c8dca674a56e34f7bd7a42cc4f2a16e8ea3bad88130e66909f6dcb"
 
       define_method(:install) do
         bin.install "kfuse"
@@ -30,7 +30,7 @@ class Kfuse < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/sambaram/kfuse/releases/download/v0.1.1/kfuse_0.1.1_linux_amd64.tar.gz"
-      sha256 "efbf4f57eefc31940839a5a49fd19eabcfc0e7e832bafcbcc480c417edf4f03f"
+      sha256 "ccc20071fc18b4d406f16030437f28a3b9bbd06d104f21e83a555fa04a261e81"
       define_method(:install) do
         bin.install "kfuse"
       end
